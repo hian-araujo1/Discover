@@ -30,7 +30,7 @@ Os arquivos e projetos estão organizados em diretórios conforme os módulos e 
 1. Clone este repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/discover.git
+git clone https://github.com/hian-araujo1/Discover
 ```
 
 2. Acesse a pasta do projeto:
